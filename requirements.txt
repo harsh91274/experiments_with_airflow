@@ -1,1 +1,8 @@
 # Astro Runtime includes the following pre-installed providers packages: https://www.astronomer.io/docs/astro/runtime-image-architecture#provider-packages
+# apache-airflow-sdk
+# airflow-sdk
+# apache-airflow-task-sdk
+airflow-python-sdk
+apache-airflow
+apache-airflow-providers-amazon
+pip install apache-airflow-providers-snowflake
