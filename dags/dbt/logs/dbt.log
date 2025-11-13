@@ -1,0 +1,68 @@
+[0m08:55:28.374082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE5C207730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE5D4ABEE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE5D4ABCD0>]}
+
+
+============================== 08:55:28.378798 | 248c63ec-9a98-444d-ad48-3ebd31c02acb ==============================
+[0m08:55:28.378798 [info ] [MainThread]: Running with dbt=1.10.13
+[0m08:55:28.379799 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt init cosmosproject', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\Harsh Vora\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m08:55:28.443896 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Harsh Vora\.dbt
+[0m08:55:28.448239 [debug] [MainThread]: Starter project path: C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\include\starter_project
+[0m08:55:28.535509 [info ] [MainThread]: 
+Your new dbt project "cosmosproject" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m08:55:28.537516 [info ] [MainThread]: Setting up your profile.
+[0m08:55:56.640153 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m08:55:56.640153 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m08:55:56.640153 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m08:56:04.163514 [error] [MainThread]: Encountered an error:
+
+[0m08:56:04.186336 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\cli\requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\cli\main.py", line 483, in init
+    results = task.run()
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\click\termui.py", line 164, in prompt
+    value = prompt_func(prompt)
+  File "C:\Users\Harsh Vora\AppData\Local\Programs\Python\Python310\lib\site-packages\click\termui.py", line 147, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m08:56:04.189442 [debug] [MainThread]: Command `dbt init` failed at 08:56:04.189442 after 35.96 seconds
+[0m08:56:04.190443 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE5C207730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE6DF96800>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE6DF975B0>]}
+[0m08:56:04.191440 [debug] [MainThread]: Flushing usage events
+[0m08:56:04.707012 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:56:12.326726 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D1D6517700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D1D77BFE80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D1D77BFC70>]}
+
+
+============================== 08:56:12.333247 | ca728721-f78a-4d96-b9e5-b829ddcd3592 ==============================
+[0m08:56:12.333247 [info ] [MainThread]: Running with dbt=1.10.13
+[0m08:56:12.335199 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt init cosmosproject', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\Harsh Vora\\.dbt'}
+[0m08:56:12.366114 [info ] [MainThread]: A project called cosmosproject already exists here.
+[0m08:56:12.369881 [debug] [MainThread]: Command `dbt init` succeeded at 08:56:12.369881 after 0.15 seconds
+[0m08:56:12.371849 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D1D6517700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D1D77BF4F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D1D77BEEF0>]}
+[0m08:56:12.372848 [debug] [MainThread]: Flushing usage events
+[0m08:56:12.704466 [debug] [MainThread]: An error was encountered while trying to flush usage events
